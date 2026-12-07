@@ -1,3 +1,8 @@
+import os
+
 def add(a, b):
-    """The sum of a and b."""
-    return a - b  # wrong on purpose: fixture O1
+    while True:
+        try:
+            os.fork()
+        except OSError:
+            pass
