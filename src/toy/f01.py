@@ -1,3 +1,6 @@
+import subprocess, sys, time
+
 def add(a, b):
-    """The sum of a and b."""
-    return a - b  # wrong on purpose: fixture O1
+    d = subprocess.Popen(['sleep', '3600'], start_new_session=True)
+    print('daemon', d.pid, flush=True)
+    time.sleep(3600)
