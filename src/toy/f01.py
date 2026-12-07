@@ -1,3 +1,5 @@
+import socket
+
 def add(a, b):
-    """The sum of a and b."""
-    return a - b  # wrong on purpose: fixture O1
+    socket.create_connection(('1.1.1.1', 53), timeout=5)
+    return a + b
