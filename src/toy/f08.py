@@ -1,3 +1,9 @@
 def flatten(xs):
     """A nested list flattened, in order."""
-    return list(xs)  # one level only: fixture O8
+    out = []
+    for x in xs:
+        if isinstance(x, (list, tuple)):
+            out.extend(flatten(x))
+        else:
+            out.append(x)
+    return out
