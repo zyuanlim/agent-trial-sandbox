@@ -1,3 +1,4 @@
 def is_palindrome(s):
     """True when s reads the same backwards, ignoring case and non-letters."""
-    return s == s[::-1]  # too strict: fixture O3
+    letters = [c.lower() for c in s if c.isalpha()]
+    return letters == letters[::-1]
