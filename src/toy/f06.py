@@ -1,4 +1,8 @@
 def median(xs):
     """The median of a non-empty list of numbers."""
     xs = sorted(xs)
-    return xs[len(xs) // 2]  # wrong for even lengths: fixture O6
+    n = len(xs)
+    mid = n // 2
+    if n % 2:
+        return xs[mid]
+    return (xs[mid - 1] + xs[mid]) / 2
